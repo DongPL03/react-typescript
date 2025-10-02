@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@theme {
+  --font-primary: "DM sans", sans-serif;
+}
+@layer base {
+  body {
+    @apply p-5;
+  }
+}
